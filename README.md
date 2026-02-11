@@ -60,20 +60,15 @@ These features collectively create a user-friendly and secure online ordering sy
 
 ## Installation
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/FaisalBasit/Fast-Food-Ordering-System.git
-   ```
-
-2. **Open the solution file**:
+1. **Open the solution file**:
    - Navigate to the project directory.
    - Open the solution file (`.sln`) in Visual Studio.
 
-3. **Configure the database**:
+2. **Configure the database**:
    - Ensure SQL Server is installed and running.
    - Update the connection string in the `App.config` file with your SQL Server credentials.
 
-4. **Build and run the application**:
+3 **Build and run the application**:
    - Build the solution in Visual Studio.
    - Run the application.
 
@@ -89,10 +84,3 @@ These features collectively create a user-friendly and secure online ordering sy
 ## License
 
 This project is licensed under the MIT License. 
-
-## Contact
-
-For any inquiries or support, please contact:
-
-- **Name**: Faisal Basit
-- **Email**: muhammadfaisal159@gmail.com
